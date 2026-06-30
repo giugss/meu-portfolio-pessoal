@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Pessoal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsividade.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div id="logo">
+                <a href="#inicio">
+                    <h1>GIULLIA</h1> 
+                </a>
+            </div>
+
+            <nav id="menu">
+                <a href="#sobre-mim">Sobre Mim</a>
+                <a href="#formacao">Formação</a>
+                <a href="#portfolio">Portfólio</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <div class="menu-mobile">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section id="inicio">
+        <div class="container">
+            <div class="inicio-texto">
+                <h1>GIULLIA GOMES</h1>
+                <p class="subtitulo">Design • UX/UI • Front-end</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="sobre-mim">
+        <div class="container">
+            <h2>SOBRE MIM</h2>
+            <p>
+               Sou estudante das áreas de Design e Programção, focada em aprender e desenvolver soluções criativas e funcionais para o meio digital.
+               Tenho interesse em Design Gráfico, UX/UI e Desenvolvimento Front-end, com o objetivo de adquirir novos conhecimentos para evoluir profissionalmente.
+            </p>
+        </div>
+    </section>
+
+    <section id="formacao">
+        <div class="container">
+            <h2>FORMAÇÃO</h2>
+            <div class="formacao">
+                <h3>Ensino Médio Técnico Completo, IFMA (2024)</h3>
+                <p>Possuo formação como Técnica de Informática com conhecimento em Informática Básica, linguagens de programação (Java e Python), Banco de Dados e Robótica.</p>
+                <br><br>
+                <h3>Ensino Superior, UFMA (2025 — cursando)</h3>
+                <p>Atualmente, curso bacharelado em Design, na modalidade presencial.</p>
+                <br><br>
+                <h3>Ensino Superior Tecnólogo, UNINTER (2025 — cursando)</h3>
+                <p>Simultaneamente, curso Análise e Desenvolvimento de Sistemas na modalidade a distância (EAD).</p>
+                <br><br>
+                <h3>Idiomas</h3>
+                <p>Inglês - Intermediário</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <div class="container">
+            <h2>PORTFÓLIO</h2>
+            <div class="portfolio">
+                <div class="projeto">
+                <h3>Portfólio Pessoal</h3>
+                <p>
+                    Desenvolvimento deste site utilizando HTML, CSS e JavaScript,
+                    aplicando conceitos de responsividade e interface.
+                </p>
+            </div>
+
+            <div class="projeto">
+                <h3>História do Pictograma</h3>
+                <p>
+                    Desenvolvimento de um site utilizando HTML, CSS e JavaScript, para uma das disciplinas da
+                    graduação em Design.
+                </p>
+                <a href="https://giugss.github.io/historia-do-pictograma-v1/" target="_blank" class="link-projeto">Ver projeto</a>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato">
+        <div class="container">
+            <h2>CONTATO</h2>
+            <div class="formulario-area">
+                <form id="formulario">
+                    <input type="text" id="nome" placeholder="Nome">
+                    <input type="email" id="email" placeholder="E-mail">
+                    <textarea id="mensagem" placeholder="Mensagem"></textarea>
+                    <button type="submit" class="btn"> Enviar </button>
+                    <p id="status-envio"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© Giullia Gomes, 2026.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+
+</body>
+</html>

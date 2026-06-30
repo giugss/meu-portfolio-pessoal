@@ -1,0 +1,107 @@
+/* Celulares */
+@media (max-width:600px){
+    section{
+        padding:80px 0;
+    }
+
+    section .container{
+        gap:30px;
+    }
+
+    h2{
+        font-size:2rem;
+    }
+
+    p{
+        font-size:.95rem;
+    }
+
+    #logo{
+        font-size:1.5rem;
+    }
+
+    .inicio-imagem img{
+        width:250px;
+    }
+
+    #formulario button{
+        width:100%;
+        max-width:none;
+    }
+
+}
+
+/* Tablets */
+@media (max-width: 960px){
+    /* HEADER */
+    header .container{
+        grid-template-columns: auto auto;
+    }
+
+    #menu{
+        display: none;
+    }
+
+    .menu-mobile{
+        display: block;
+        justify-self: end;
+        font-size: 2rem;
+        cursor: pointer;
+    }
+
+    /* MENU ABERTO */
+    #menu.ativo{
+        display:flex;
+        flex-direction:column;
+        position:absolute;
+        top:80px;
+        left:0;
+        width:100%;
+        padding:30px 0;
+        background:#0D0303;
+        border-bottom:1px solid rgba(255,255,255,.08);
+        align-items:center;
+        gap:25px;
+    }
+
+    /* SECTIONS */
+    section .container{
+        grid-template-columns:1fr;
+        gap:40px;
+    }
+
+    h2{
+        margin-bottom:0;
+    }
+
+    /* INÍCIO */
+    #inicio .container{
+        text-align:center;
+    }
+
+    .inicio-imagem{
+        order:-1;
+    }
+
+    .inicio-texto h1{
+        font-size:2.8rem;
+    }
+
+    /* CONTATO */
+    #contato .container{
+        grid-template-columns:1fr;
+        gap:30px;
+        text-align: center;
+    }
+
+    .formulario-area{
+        width:100%;
+        max-width: 500px;
+        margin: 0 auto;
+        transform: none;
+    }
+
+    #contato h2{
+        margin-bottom: 20px;
+    }
+}

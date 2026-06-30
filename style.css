@@ -1,0 +1,355 @@
+/* LIMPAR FORMATAÇÕES*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ROLAR A PÁG */
+html{
+    scroll-behavior: smooth;
+}
+
+/* FORMATAÇÕES GENÉRICAS */
+body{
+    font-family: 'Inter',sans-serif;
+    background: #0D0303;
+    color: #FFFFFF;
+    overflow-x: hidden;
+    padding-top:80px;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+.container{
+    width: min(1200px,90%);
+    margin: auto;
+}
+
+section{
+    padding: 120px 0;
+    display: flex;
+    align-items: center;
+    position: relative;
+    background: #0D0303;
+}
+
+section .container{
+    display:grid;
+    grid-template-columns: 320px 1fr;
+    gap:80px;
+    align-items: center;
+}
+
+section:not(#contato)::after{
+    content:"";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 85%;
+    height: 1px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        rgba(255,255,255,.15),
+        transparent
+    );
+}
+
+h1, h2, h3{ 
+    font-family: 'Poppins',sans-serif;
+}
+
+h2{
+    font-size: 2.6rem;
+    margin-bottom: 25px;
+    text-align: justify;
+    color: #FF0055;
+}
+
+h3{
+    margin-bottom: 10px;
+    line-height: 1.8;
+    color: #FFFFFF; 
+    text-align: justify;
+}
+
+p{
+    max-width: 780px;
+    line-height: 1.8;
+    color: #FFFFFF; 
+    text-align: justify;
+}
+
+/* HEADER */
+header{
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    backdrop-filter:blur(18px);
+    border-bottom:1px solid rgb(255,255,255,.08);
+}
+
+header .container{
+    height: 80px;
+    display: grid;
+    grid-template-columns: 450px 1fr;
+    align-items: center;
+}
+
+#logo{
+    font-size: 1.5rem;
+    color: #FF0055; 
+}
+
+#logo a{
+    display: inline-block;
+    transition: .3s;
+}
+
+#logo a:hover{
+    opacity: .8;
+}
+
+#menu{
+    justify-self:end;
+    display: flex;
+    gap: 40px;
+
+}
+
+#menu a{
+    position: relative;
+    transition: .3s;
+}
+
+#menu a:hover{
+    opacity: .8;
+}
+
+#menu a::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    left: 0;
+    bottom: -8px;
+    height: 2px;
+    background: #FF0055;
+    transition: .3s;
+}
+
+#menu a:hover::after{
+    width: 100%;
+}
+
+.menu-mobile{
+    display: none;
+    font-size: 1.8rem;
+    padding-right:10px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.menu-mobile:hover{
+    color: #FF0055;
+}
+
+/* INÍCIO */
+#inicio{
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+#inicio::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at top left, rgba(255,0,85,.12), transparent 45%),
+        radial-gradient(circle at bottom right, rgba(255,0,85,.08), transparent 55%),
+        rgba(0,0,0,.65);
+    z-index: 0;
+}
+
+#inicio .container{
+    position: relative;
+    z-index: 1;
+}
+
+.inicio-texto{
+    max-width: 700px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+}
+
+#inicio h1{
+    font-size: clamp(3.5rem, 6vw, 6rem);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    line-height: 1.05;
+    margin-bottom: 10px;
+}
+
+.subtitulo{
+    font-size: 1.5rem;
+    color: #FF0055;
+    font-weight: 600;
+    margin-bottom: 0.5px;
+}
+
+/* PORTFÓLIO */
+.portfolio{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.projeto{
+    padding: 30px 0;
+    border-bottom: 1px solid rgba(255,255,255,.12);
+}
+
+.projeto:last-child{
+    border-bottom: none;
+}
+
+.projeto h3{
+    margin-bottom: 10px;
+}
+
+.link-projeto{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #FF0055;
+    text-decoration: none;
+    position: relative;
+    transition: .3s;
+}
+
+.link-projeto:hover{
+    gap: 12px;
+    opacity: .9;
+}
+
+/* CONTATO */
+#contato{
+    text-align: center;
+    padding: 80px 0 40px;
+    justify-content: flex-start;
+}
+
+#contato .container{ 
+    margin: auto; 
+    margin-bottom: 30px;
+    display: grid; 
+    grid-template-columns:320px 1fr;
+    align-items: center; 
+    gap: 250px; 
+}
+
+#contato h2{
+    margin-bottom: 110px;
+}
+
+.formulario-area{
+    flex: 0.7;
+    width: 90%;
+    max-width: 700px;
+    margin: 0 auto;
+    transform: translateX(-50px);
+}
+
+#formulario{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#formulario input, #formulario textarea{
+    width:100%;
+    padding:16px;
+    font-family:'Inter',sans-serif;
+    font-size:1rem;
+    color:#FFFFFF;
+    background:#1A1A1A;
+    border:2px solid transparent;
+    border-radius:12px;
+    outline:none;
+    transition:.3s;
+}
+
+#formulario input:focus, #formulario textarea:focus{
+    border-color:#FF0055;
+}
+
+#formulario textarea{
+    resize:none;
+    height:180px;
+}
+
+#formulario button{
+    width: 120px;
+    padding: 14px;
+    align-self: center;
+    border: none;
+    border-radius: 12px;
+    font-family: 'Inter',sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    background-color:#FF0055;
+    color:#FFFFFF ;
+    cursor: pointer;
+    transition:.3s;
+}
+
+#formulario button:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 15px rgba(255,0,85,.35);
+} 
+
+/* PARA O PREENCHIMENTO DE TEXTO FICAR NA COR PADRÃO*/
+#formulario input:-webkit-autofill,
+#formulario input:-webkit-autofill:hover,
+#formulario input:-webkit-autofill:focus,
+#formulario textarea:-webkit-autofill{
+    -webkit-box-shadow: 0 0 0px 1000px #1A1A1A inset;
+    -webkit-text-fill-color: #FFFFFF;
+    transition: background-color 5000s ease-in-out 0s;
+    caret-color: #FFFFFF;
+}
+
+#status-envio{
+    width: 100%;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* FOOTER */
+footer{
+    border-top: 1px solid rgba(255,255,255,.08);
+    padding: 20px;
+    text-align: center;
+    background-color: #0D0303;
+}
+
+footer p{
+    max-width: none;
+    width: 100%;
+    text-align: center;
+    opacity: .3;
+}
